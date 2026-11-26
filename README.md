@@ -1,7 +1,7 @@
 - 👋 Hi, I’m @lokjithp
 - 👀 I’m interested in Data Analysis and Machine Learning
 - 🌱 I’m currently working as a Senior Analyst in TSB Bank and hold a master's degree in Machine Learning at the Royal Holloway University of London ...
-- 💞️ I’m looking to collaborate on any interesting ML Project
+-  I’m looking to collaborate on any interesting ML Project
 - 📫 email_Id: lokjithpigili@gmail.com
 
 
